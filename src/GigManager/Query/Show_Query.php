@@ -53,6 +53,28 @@ class Show_Query {
 	}
 
 	/**
+	 * Fetch a single published show by post ID.
+	 *
+	 * @since 1.1.1
+	 *
+	 * @param int $show_id The show post ID.
+	 *
+	 * @return array<int, array<string, mixed>> One prepared show, or empty when not found.
+	 */
+	public function get_show( int $show_id ): array {
+		$query = new WP_Query(
+			[
+				'post_type'      => 'gigmanager_show',
+				'post_status'    => 'publish',
+				'p'              => $show_id,
+				'posts_per_page' => 1,
+			]
+		);
+
+		return $this->prepare_show_data( $query );
+	}
+
+	/**
 	 * Build WP_Query arguments from query parameters.
 	 *
 	 * @since 1.1.0
@@ -71,7 +93,7 @@ class Show_Query {
 		$args = [
 			'post_type'      => 'gigmanager_show',
 			'post_status'    => 'publish',
-			'posts_per_page' => $limit > 0 ? $limit : -1,
+			'posts_per_page' => $limit > 0 ? $limit : - 1,
 			'meta_key'       => $prefix . 'date', // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key
 			'orderby'        => 'meta_value',
 			'order'          => $sort,

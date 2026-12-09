@@ -2,6 +2,7 @@
 
 namespace AGU\GigManager\Feed;
 
+use AGU\GigManager\Query\Show_Query;
 use DateInterval;
 use DateTime;
 
@@ -21,11 +22,13 @@ class Ical_Feed extends Abstract_Feed {
 	 * Render the iCal feed.
 	 *
 	 * @since 1.1.0
+	 * @since 1.1.1 Renders a single show when the show parameter is present.
 	 *
 	 * @return void
 	 */
 	public function render(): void {
-		$shows = $this->get_shows();
+		$show_id = $this->get_show_id();
+		$shows   = $show_id > 0 ? ( new Show_Query() )->get_show( $show_id ) : $this->get_shows();
 		$lines = [];
 
 		$lines[] = 'BEGIN:VCALENDAR';
@@ -48,7 +51,12 @@ class Ical_Feed extends Abstract_Feed {
 
 		if ( ! headers_sent() ) {
 			header( 'Content-Type: text/calendar; charset=' . get_option( 'blog_charset' ), true );
-			header( 'Content-Disposition: inline; filename="gigmanager.ics"' );
+			if ( $show_id > 0 ) {
+				// A single show is a download, named after the show.
+				header( 'Content-Disposition: attachment; filename="gigmanager-show-' . $show_id . '.ics"' );
+			} else {
+				header( 'Content-Disposition: inline; filename="gigmanager.ics"' );
+			}
 		}
 
 		echo $output; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Values escaped per iCal rules via escape_text().

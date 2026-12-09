@@ -47,6 +47,18 @@ abstract class Abstract_Feed {
 	}
 
 	/**
+	 * Get the requested single-show ID, or 0 when none was requested.
+	 *
+	 * @since 1.1.1
+	 *
+	 * @return int
+	 */
+	protected function get_show_id(): int {
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		return isset( $_GET['show'] ) ? absint( wp_unslash( $_GET['show'] ) ) : 0;
+	}
+
+	/**
 	 * Get the requested scope, defaulting to "upcoming".
 	 *
 	 * Feeds are public read-only endpoints; no nonce is required.

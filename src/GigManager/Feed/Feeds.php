@@ -119,6 +119,19 @@ class Feeds {
 	}
 
 	/**
+	 * Build the URL of the single-show .ics download.
+	 *
+	 * @since 1.1.1
+	 *
+	 * @param int $show_id The show post ID.
+	 *
+	 * @return string
+	 */
+	public static function get_show_ical_url( int $show_id ): string {
+		return self::get_feed_url( self::ICAL_FEED, [ 'show' => $show_id ] );
+	}
+
+	/**
 	 * Flag a rewrite-rule flush when the plugin version changes.
 	 *
 	 * The feed rewrite rules are added on `init`; when upgrading an existing
