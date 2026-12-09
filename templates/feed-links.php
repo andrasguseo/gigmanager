@@ -8,8 +8,9 @@
  * This template can be overridden by copying it to
  * {your-theme}/gigmanager/feed-links.php
  *
- * @since 1.1.0
  * @version 1.1.0
+ *
+ * @since   1.1.0
  *
  * @var array $feed_links Feed URLs keyed by format ('rss', 'ical'). Empty when
  *                        the "Display Feed Links" setting is disabled.
@@ -28,7 +29,8 @@ $has_ical = ! empty( $feed_links['ical'] );
 ?>
 <p class="gigmanager gigmanager-feed-links">
 	<?php if ( $has_rss ) : ?>
-		<a class="gigmanager-feed-links__link gigmanager-feed-links__link--rss" href="<?php echo esc_url( $feed_links['rss'] ); ?>">
+		<a class="gigmanager-feed-links__link gigmanager-feed-links__link--rss"
+		   href="<?php echo esc_url( $feed_links['rss'] ); ?>">
 			<?php esc_html_e( 'RSS', 'gigmanager' ); ?>
 		</a>
 	<?php endif; ?>
@@ -38,7 +40,8 @@ $has_ical = ! empty( $feed_links['ical'] );
 	<?php endif; ?>
 
 	<?php if ( $has_ical ) : ?>
-		<a class="gigmanager-feed-links__link gigmanager-feed-links__link--ical" href="<?php echo esc_url( $feed_links['ical'] ); ?>">
+		<a class="gigmanager-feed-links__link gigmanager-feed-links__link--ical"
+		   href="<?php echo esc_url( $feed_links['ical'] ); ?>">
 			<?php esc_html_e( 'iCal', 'gigmanager' ); ?>
 		</a>
 	<?php endif; ?>
