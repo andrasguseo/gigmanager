@@ -94,7 +94,7 @@ Both accept the same filters as the shortcode via query parameters — `scope`, 
 
 Yes. The classic template keeps them as plain links by default, but they carry the same `gigmanager-btn` classes as the list and table templates. To get the button look, add this under **Appearance → Customize → Additional CSS**:
 
-```
+`
 .gigmanager-classic .gigmanager-btn,
 .gigmanager-classic .gigmanager-btn:hover {
 	display: inline-block;
@@ -112,7 +112,7 @@ Yes. The classic template keeps them as plain links by default, but they carry t
 	border-color: #1d2327;
 	color: #fff;
 }
-```
+`
 
 = Can fans add a single show to their calendar? =
 
