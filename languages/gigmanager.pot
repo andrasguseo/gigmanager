@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: GigManager 1.1.0\n"
+"Project-Id-Version: GigManager 1.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gigmanager\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-17T08:52:08+00:00\n"
+"POT-Creation-Date: 2026-12-09T16:05:30+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: gigmanager\n"
@@ -18,6 +18,7 @@ msgstr ""
 #: gigmanager.php
 #: src/GigManager/CPT/CPT_Registry.php:213
 #: src/GigManager/CPT/CPT_Registry.php:214
+#: src/GigManager/Template/Override_Checker.php:97
 msgid "GigManager"
 msgstr ""
 
@@ -100,7 +101,7 @@ msgstr ""
 #: src/GigManager/Admin/Onboarding.php:73
 #: src/GigManager/CPT/CPT_Registry.php:62
 #: src/GigManager/CPT/CPT_Registry.php:63
-#: src/GigManager/Shortcode/Shows.php:262
+#: src/GigManager/Shortcode/Shows.php:265
 msgid "Shows"
 msgstr ""
 
@@ -242,305 +243,315 @@ msgstr ""
 
 #: src/GigManager/Admin/Settings.php:52
 #: src/GigManager/Admin/Settings.php:53
-#: src/GigManager/Admin/Settings.php:729
+#: src/GigManager/Admin/Settings.php:758
 msgid "Settings"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:162
+#: src/GigManager/Admin/Settings.php:167
 msgid "General"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:163
+#: src/GigManager/Admin/Settings.php:168
 msgid "Labels"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:164
+#: src/GigManager/Admin/Settings.php:169
 msgid "Help"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:169
+#: src/GigManager/Admin/Settings.php:174
 msgid "GigManager Settings"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:174
+#: src/GigManager/Admin/Settings.php:179
 msgid "Your sticky defaults have been cleared."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:181
+#: src/GigManager/Admin/Settings.php:186
 msgid "Your Shows page has been recreated."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:239
+#: src/GigManager/Admin/Settings.php:246
 msgid "Shows Page"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:248
+#: src/GigManager/Admin/Settings.php:255
 msgid "— Select a page —"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:254
+#: src/GigManager/Admin/Settings.php:261
 msgid "The selected page no longer exists. Please choose a new page."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:259
+#: src/GigManager/Admin/Settings.php:266
 msgid "The Upcoming Shows widget can link to this page. Add a shortcode to this page to display your full show listing."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:265
+#: src/GigManager/Admin/Settings.php:272
 msgid "Display Country on Venue"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:272
-#: src/GigManager/Admin/Settings.php:294
-#: src/GigManager/Admin/Settings.php:313
-#: src/GigManager/Admin/Settings.php:332
-#: src/GigManager/Admin/Settings.php:354
+#: src/GigManager/Admin/Settings.php:279
+#: src/GigManager/Admin/Settings.php:301
+#: src/GigManager/Admin/Settings.php:320
+#: src/GigManager/Admin/Settings.php:339
+#: src/GigManager/Admin/Settings.php:361
+#: src/GigManager/Admin/Settings.php:383
 msgid "Yes"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:278
-#: src/GigManager/Admin/Settings.php:300
-#: src/GigManager/Admin/Settings.php:319
-#: src/GigManager/Admin/Settings.php:338
-#: src/GigManager/Admin/Settings.php:360
+#: src/GigManager/Admin/Settings.php:285
+#: src/GigManager/Admin/Settings.php:307
+#: src/GigManager/Admin/Settings.php:326
+#: src/GigManager/Admin/Settings.php:345
+#: src/GigManager/Admin/Settings.php:367
+#: src/GigManager/Admin/Settings.php:389
 msgid "No"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:281
+#: src/GigManager/Admin/Settings.php:288
 msgid "Useful for international touring acts. Local performers can turn this off to reduce clutter."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:287
+#: src/GigManager/Admin/Settings.php:294
 msgid "Artist Name Links to URL"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:306
+#: src/GigManager/Admin/Settings.php:313
 msgid "Venue Name Links to URL"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:325
+#: src/GigManager/Admin/Settings.php:332
 msgid "Display Feed Links"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:341
+#: src/GigManager/Admin/Settings.php:348
 msgid "Display \"RSS | iCal\" links below your show listings so fans can add the dates to their calendar."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:347
-msgid "Enable Sticky Defaults"
+#: src/GigManager/Admin/Settings.php:354
+msgid "Display Add to Calendar Links"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:363
-msgid "When enabled, the Artist, Venue, and Tour fields are pre-filled with the values from your last new show."
-msgstr ""
-
-#: src/GigManager/Admin/Settings.php:374
-msgid "Clear your default Artist, Venue, and Tour? This cannot be undone."
+#: src/GigManager/Admin/Settings.php:370
+msgid "Display an \"Add to calendar\" link on each show in your listings, downloading a single .ics file for that date."
 msgstr ""
 
 #: src/GigManager/Admin/Settings.php:376
-msgid "Click here to clear your defaults."
-msgstr ""
-
-#: src/GigManager/Admin/Settings.php:385
-msgid "Onboarding"
+msgid "Enable Sticky Defaults"
 msgstr ""
 
 #: src/GigManager/Admin/Settings.php:392
+msgid "When enabled, the Artist, Venue, and Tour fields are pre-filled with the values from your last new show."
+msgstr ""
+
+#: src/GigManager/Admin/Settings.php:403
+msgid "Clear your default Artist, Venue, and Tour? This cannot be undone."
+msgstr ""
+
+#: src/GigManager/Admin/Settings.php:405
+msgid "Click here to clear your defaults."
+msgstr ""
+
+#: src/GigManager/Admin/Settings.php:414
+msgid "Onboarding"
+msgstr ""
+
+#: src/GigManager/Admin/Settings.php:421
 msgid "View Welcome Screen"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:411
+#: src/GigManager/Admin/Settings.php:440
 msgid "These labels are used on the front end only. Admin labels are not affected."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:459
+#: src/GigManager/Admin/Settings.php:488
 msgid "Show (singular)"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:463
+#: src/GigManager/Admin/Settings.php:492
 msgid "Show (plural)"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:467
+#: src/GigManager/Admin/Settings.php:496
 msgid "Artist (singular)"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:471
+#: src/GigManager/Admin/Settings.php:500
 msgid "Artist (plural)"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:475
+#: src/GigManager/Admin/Settings.php:504
 msgid "Tour (singular)"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:479
+#: src/GigManager/Admin/Settings.php:508
 msgid "Tour (plural)"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:483
+#: src/GigManager/Admin/Settings.php:512
 msgid "Venue (singular)"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:487
+#: src/GigManager/Admin/Settings.php:516
 msgid "Venue (plural)"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:491
+#: src/GigManager/Admin/Settings.php:520
 msgid "Ticket Button Label"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:495
+#: src/GigManager/Admin/Settings.php:524
 msgid "External Link Button Label"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:499
+#: src/GigManager/Admin/Settings.php:528
 msgid "\"No Upcoming Shows\" Message"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:502
+#: src/GigManager/Admin/Settings.php:531
 msgid "Displayed when no shows match the current shortcode filter."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:505
+#: src/GigManager/Admin/Settings.php:534
 msgid "\"No Past Shows\" Message"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:521
+#: src/GigManager/Admin/Settings.php:550
 msgid "Support"
 msgstr ""
 
 #. translators: 1: opening <a> tag, 2: closing </a> tag and external link icon
-#: src/GigManager/Admin/Settings.php:526
+#: src/GigManager/Admin/Settings.php:555
 #, php-format
 msgid "I'm happy to support you with bugs and issues through the %1$sofficial WordPress.org support forums of GigManager%2$s. Feel free to also submit feature requests there and if there is a high demand, it just might make it into the plugin."
 msgstr ""
 
 #. translators: 1: opening <a> tag, 2: closing </a> tag and external link icon, 3: opening <a> tag, 4: closing </a> tag and external link icon
-#: src/GigManager/Admin/Settings.php:536
+#: src/GigManager/Admin/Settings.php:565
 #, php-format
 msgid "In exchange, you can support me and my work by leaving a %1$sreview%2$s, by a %3$sdonation%4$s, or by spreading the word on social media."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:545
+#: src/GigManager/Admin/Settings.php:574
 msgid "Shortcode"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:547
+#: src/GigManager/Admin/Settings.php:576
 msgid "Use the following shortcode to display shows on any page or post:"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:550
+#: src/GigManager/Admin/Settings.php:579
 msgid "Attributes"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:555
+#: src/GigManager/Admin/Settings.php:584
 msgid "Attribute"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:556
+#: src/GigManager/Admin/Settings.php:585
 msgid "Values"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:557
+#: src/GigManager/Admin/Settings.php:586
 msgid "Default"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:558
+#: src/GigManager/Admin/Settings.php:587
 msgid "Description"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:566
+#: src/GigManager/Admin/Settings.php:595
 msgid "Which shows to display based on date."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:570
+#: src/GigManager/Admin/Settings.php:599
 msgid "Artist slug or ID"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:571
+#: src/GigManager/Admin/Settings.php:600
 msgid "(all artists)"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:572
+#: src/GigManager/Admin/Settings.php:601
 msgid "Filter shows by a specific artist."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:576
+#: src/GigManager/Admin/Settings.php:605
 msgid "Number"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:577
+#: src/GigManager/Admin/Settings.php:606
 msgid "(no limit)"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:578
+#: src/GigManager/Admin/Settings.php:607
 msgid "Maximum number of shows to display."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:583
+#: src/GigManager/Admin/Settings.php:612
 msgid "ASC for upcoming/today/all, DESC for past"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:584
+#: src/GigManager/Admin/Settings.php:613
 msgid "Sort direction by date."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:590
+#: src/GigManager/Admin/Settings.php:619
 msgid "Display template to use."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:595
+#: src/GigManager/Admin/Settings.php:624
 msgid "Examples"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:600
+#: src/GigManager/Admin/Settings.php:629
 msgid "All upcoming shows in list format."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:604
+#: src/GigManager/Admin/Settings.php:633
 msgid "Past shows in a table."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:608
+#: src/GigManager/Admin/Settings.php:637
 msgid "Next 5 upcoming shows for a specific artist."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:612
+#: src/GigManager/Admin/Settings.php:641
 msgid "All shows, newest first, classic layout."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:619
+#: src/GigManager/Admin/Settings.php:648
 msgid "Templates"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:621
+#: src/GigManager/Admin/Settings.php:650
 msgid "Three built-in templates are available:"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:626
+#: src/GigManager/Admin/Settings.php:655
 msgid "Card-style layout with date, details, and action buttons. Best for modern themes."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:630
+#: src/GigManager/Admin/Settings.php:659
 msgid "Traditional data table with one row per show and sortable-style columns."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:634
+#: src/GigManager/Admin/Settings.php:663
 msgid "Two-row layout with show details on a second row."
 msgstr ""
 
 #. translators: 1: plugin templates path, 2: theme override path
-#: src/GigManager/Admin/Settings.php:641
+#: src/GigManager/Admin/Settings.php:670
 #, php-format
 msgid "To customise templates, copy files from %1$s to %2$s. Your theme copies will take priority over the plugin defaults."
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:648
+#: src/GigManager/Admin/Settings.php:677
 msgid "Time Zones"
 msgstr ""
 
-#: src/GigManager/Admin/Settings.php:651
+#: src/GigManager/Admin/Settings.php:680
 msgid "All shows use the site timezone (Settings → General → Timezone). For multi-timezone touring, add the timezone manually in the show's Notes field (e.g., \"8pm ET / 7pm CT\")."
 msgstr ""
 
@@ -550,30 +561,30 @@ msgstr ""
 
 #: src/GigManager/Admin/Show_List.php:53
 #: src/GigManager/Meta/Show_Meta.php:164
-#: templates/table.php:42
+#: templates/table.php:48
 msgid "Time"
 msgstr ""
 
 #: src/GigManager/Admin/Show_List.php:54
 #: src/GigManager/Meta/Show_Meta.php:179
-#: src/GigManager/Shortcode/Shows.php:263
+#: src/GigManager/Shortcode/Shows.php:266
 msgid "Artist"
 msgstr ""
 
 #: src/GigManager/Admin/Show_List.php:55
 #: src/GigManager/Meta/Show_Meta.php:214
-#: src/GigManager/Shortcode/Shows.php:264
+#: src/GigManager/Shortcode/Shows.php:267
 msgid "Venue"
 msgstr ""
 
 #: src/GigManager/Admin/Show_List.php:56
 #: src/GigManager/Meta/Show_Meta.php:254
-#: src/GigManager/Shortcode/Shows.php:265
+#: src/GigManager/Shortcode/Shows.php:268
 msgid "Tour"
 msgstr ""
 
 #: src/GigManager/Admin/Show_List.php:57
-#: templates/table.php:53
+#: templates/table.php:59
 msgid "Status"
 msgstr ""
 
@@ -582,24 +593,24 @@ msgid "Tickets"
 msgstr ""
 
 #: src/GigManager/Admin/Show_List.php:158
-#: src/GigManager/Feed/Ical_Feed.php:142
+#: src/GigManager/Feed/Ical_Feed.php:150
 #: src/GigManager/Feed/Rss_Feed.php:80
 #: src/GigManager/Meta/Show_Meta.php:284
 #: src/GigManager/Widget/Upcoming_Shows.php:204
-#: templates/classic.php:132
-#: templates/list.php:68
-#: templates/table.php:94
+#: templates/classic.php:146
+#: templates/list.php:81
+#: templates/table.php:103
 msgid "Cancelled"
 msgstr ""
 
 #: src/GigManager/Admin/Show_List.php:162
-#: src/GigManager/Feed/Ical_Feed.php:144
+#: src/GigManager/Feed/Ical_Feed.php:152
 #: src/GigManager/Feed/Rss_Feed.php:82
 #: src/GigManager/Meta/Show_Meta.php:287
 #: src/GigManager/Widget/Upcoming_Shows.php:206
-#: templates/classic.php:134
-#: templates/list.php:70
-#: templates/table.php:96
+#: templates/classic.php:148
+#: templates/list.php:83
+#: templates/table.php:105
 msgid "Sold Out"
 msgstr ""
 
@@ -617,8 +628,8 @@ msgstr ""
 
 #: src/GigManager/Admin/Venue_List.php:42
 #: src/GigManager/Meta/Venue_Meta.php:112
-#: templates/classic.php:42
-#: templates/table.php:46
+#: templates/classic.php:48
+#: templates/table.php:52
 msgid "City"
 msgstr ""
 
@@ -775,13 +786,13 @@ msgid "No tours found in Trash."
 msgstr ""
 
 #. translators: %s: site name.
-#: src/GigManager/Feed/Abstract_Feed.php:118
+#: src/GigManager/Feed/Abstract_Feed.php:130
 #, php-format
 msgid "%s — Shows"
 msgstr ""
 
 #. translators: 1: artist name, 2: venue and/or city.
-#: src/GigManager/Feed/Abstract_Feed.php:144
+#: src/GigManager/Feed/Abstract_Feed.php:156
 #, php-format
 msgid "%1$s at %2$s"
 msgstr ""
@@ -874,8 +885,8 @@ msgid "Show Details"
 msgstr ""
 
 #: src/GigManager/Meta/Show_Meta.php:146
-#: templates/classic.php:40
-#: templates/table.php:40
+#: templates/classic.php:46
+#: templates/table.php:46
 msgid "Date"
 msgstr ""
 
@@ -968,30 +979,66 @@ msgid "Postal Code"
 msgstr ""
 
 #: src/GigManager/Meta/Venue_Meta.php:162
-#: templates/classic.php:45
-#: templates/table.php:48
+#: templates/classic.php:51
+#: templates/table.php:54
 msgid "Country"
 msgstr ""
 
-#: src/GigManager/Shortcode/Shows.php:159
+#: src/GigManager/Shortcode/Shows.php:162
 msgid "No past shows."
 msgstr ""
 
-#: src/GigManager/Shortcode/Shows.php:161
+#: src/GigManager/Shortcode/Shows.php:164
 msgid "No upcoming shows."
 msgstr ""
 
-#: src/GigManager/Shortcode/Shows.php:261
+#: src/GigManager/Shortcode/Shows.php:264
 msgid "Show"
 msgstr ""
 
-#: src/GigManager/Shortcode/Shows.php:266
+#: src/GigManager/Shortcode/Shows.php:269
 #: src/GigManager/Widget/Upcoming_Shows.php:100
 msgid "Buy Tickets"
 msgstr ""
 
-#: src/GigManager/Shortcode/Shows.php:267
+#: src/GigManager/Shortcode/Shows.php:270
 msgid "More Info"
+msgstr ""
+
+#: src/GigManager/Template/Override_Checker.php:70
+msgid "GigManager template overrides"
+msgstr ""
+
+#: src/GigManager/Template/Override_Checker.php:94
+msgid "GigManager template overrides are up to date"
+msgstr ""
+
+#: src/GigManager/Template/Override_Checker.php:100
+msgid "Your theme either does not override GigManager templates, or its overrides match this version of the plugin."
+msgstr ""
+
+#. translators: %s: the plugin template's version.
+#: src/GigManager/Template/Override_Checker.php:113
+#, php-format
+msgid "Your copy has no version header. The plugin's template is version %s."
+msgstr ""
+
+#. translators: 1: version of the copy in the theme, 2: the plugin template's version.
+#: src/GigManager/Template/Override_Checker.php:116
+#, php-format
+msgid "Your copy is version %1$s. The plugin's template is version %2$s."
+msgstr ""
+
+#: src/GigManager/Template/Override_Checker.php:123
+msgid "Some GigManager template overrides may be out of date"
+msgstr ""
+
+#: src/GigManager/Template/Override_Checker.php:124
+msgid "These templates in your theme override GigManager templates that have changed since the override was made. They may be missing newer features or fixes."
+msgstr ""
+
+#: src/GigManager/Template/Override_Checker.php:125
+msgid "Compare each file with the same file in the plugin's templates folder and copy over the changes. Then set the @version line in your copy to the plugin template's version."
 msgstr ""
 
 #: src/GigManager/Widget/Upcoming_Shows.php:28
@@ -1027,34 +1074,38 @@ msgstr ""
 msgid "This phrase is used to link to the page specified in your GigManager settings. (Leave blank to disable this link.)"
 msgstr ""
 
-#: templates/classic.php:107
+#: templates/calendar-link.php:31
+msgid "Add to calendar"
+msgstr ""
+
+#: templates/classic.php:116
 msgid "Time:"
 msgstr ""
 
-#: templates/classic.php:111
+#: templates/classic.php:121
 msgid "Admission:"
 msgstr ""
 
-#: templates/classic.php:115
+#: templates/classic.php:126
 msgid "Box office:"
 msgstr ""
 
-#: templates/classic.php:119
+#: templates/classic.php:131
 msgid "Address:"
 msgstr ""
 
-#: templates/classic.php:123
+#: templates/classic.php:136
 msgid "Venue phone:"
 msgstr ""
 
-#: templates/feed-links.php:31
+#: templates/feed-links.php:34
 msgid "RSS"
 msgstr ""
 
-#: templates/feed-links.php:41
+#: templates/feed-links.php:45
 msgid "iCal"
 msgstr ""
 
-#: templates/table.php:54
+#: templates/table.php:60
 msgid "Actions"
 msgstr ""
