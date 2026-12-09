@@ -138,6 +138,7 @@ Go to **Settings → Permalinks** and click **Save Changes** without changing an
 * Fix - Feed URLs could return a 404 after updating. The plugin now checks that the feed rewrite rules exist and refreshes them itself, so sites already affected are repaired without resaving permalinks.
 * Feature - Add an "Add to calendar" link to each show in the list, table and classic templates, downloading a single-show .ics file.
 * Feature - Add a "Display Add to Calendar Links" setting on the General tab to turn those links on or off.
+* Feature - Templates now carry a `@version` header, and a Site Health test flags theme overrides (in `{your-theme}/gigmanager/`) that are older than the plugin's template or have no version header.
 * Tweak - The classic template's ticket and "More Info" links now carry the same `gigmanager-btn` classes as the list and table templates, so they can be styled as buttons. They still look like plain links by default.
 * Tweak - Add a space after the "More Info" button in the classic template so it no longer runs into the text that follows.
 
