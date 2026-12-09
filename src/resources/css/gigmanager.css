@@ -185,6 +185,10 @@
 	text-decoration: underline;
 }
 
+.gigmanager-table .gigmanager-btn:not(:last-child) {
+	margin-bottom: 1px;
+}
+
 /* ==========================================================================
    Classic template
    ========================================================================== */
@@ -225,6 +229,24 @@ td.gigmanager-classic__notes {
 .gigmanager-classic .label {
 	color: #666;
 }
+.gigmanager-classic .gigmanager-btn,
+.gigmanager-classic .gigmanager-btn:hover {
+	display: inline;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font-size: inherit;
+	font-weight: inherit;
+	text-decoration: underline;
+	white-space: normal;
+}
+
+.gigmanager-classic .gigmanager-btn,
+.gigmanager-classic .gigmanager-calendar-link {
+	margin-right: 0.5em;
+}
+
 /* ==========================================================================
    Widget
    ========================================================================== */
@@ -339,6 +361,10 @@ td.gigmanager-classic__notes {
 .gigmanager-feed-links__separator {
 	margin: 0 0.5em;
 	color: #999;
+}
+
+.gigmanager-calendar-link {
+	white-space: nowrap;
 }
 
 /* ==========================================================================
