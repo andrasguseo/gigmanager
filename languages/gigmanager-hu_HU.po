@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GigManager 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gigmanager\n"
-"POT-Creation-Date: 2026-09-17T08:52:08+00:00\n"
-"PO-Revision-Date: 2026-09-17 11:02+0200\n"
+"POT-Creation-Date: 2026-12-09T16:05:30+00:00\n"
+"PO-Revision-Date: 2026-12-09 17:17+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: hu_HU\n"
@@ -18,6 +18,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: gigmanager.php src/GigManager/CPT/CPT_Registry.php:213
 #: src/GigManager/CPT/CPT_Registry.php:214
+#: src/GigManager/Template/Override_Checker.php:97
 msgid "GigManager"
 msgstr "GigManager"
 
@@ -101,7 +102,7 @@ msgstr "Adat típus"
 #: src/GigManager/Admin/Onboarding.php:73
 #: src/GigManager/CPT/CPT_Registry.php:62
 #: src/GigManager/CPT/CPT_Registry.php:63
-#: src/GigManager/Shortcode/Shows.php:262
+#: src/GigManager/Shortcode/Shows.php:265
 msgid "Shows"
 msgstr "Előadások"
 
@@ -267,47 +268,47 @@ msgstr ""
 "vagy válasszunk egy másik oldalt a %5$sBeállítások%6$s menüben."
 
 #: src/GigManager/Admin/Settings.php:52 src/GigManager/Admin/Settings.php:53
-#: src/GigManager/Admin/Settings.php:729
+#: src/GigManager/Admin/Settings.php:758
 msgid "Settings"
 msgstr "Beállítások"
 
-#: src/GigManager/Admin/Settings.php:162
+#: src/GigManager/Admin/Settings.php:167
 msgid "General"
 msgstr "Általános"
 
-#: src/GigManager/Admin/Settings.php:163
+#: src/GigManager/Admin/Settings.php:168
 msgid "Labels"
 msgstr "Feliratok"
 
-#: src/GigManager/Admin/Settings.php:164
+#: src/GigManager/Admin/Settings.php:169
 msgid "Help"
 msgstr "Segítség"
 
-#: src/GigManager/Admin/Settings.php:169
+#: src/GigManager/Admin/Settings.php:174
 msgid "GigManager Settings"
 msgstr "GigManager beállítások"
 
-#: src/GigManager/Admin/Settings.php:174
+#: src/GigManager/Admin/Settings.php:179
 msgid "Your sticky defaults have been cleared."
 msgstr "A ragadós alapértelmezéseid törölve lettek."
 
-#: src/GigManager/Admin/Settings.php:181
+#: src/GigManager/Admin/Settings.php:186
 msgid "Your Shows page has been recreated."
 msgstr "A műsor oldal létre lett hozva."
 
-#: src/GigManager/Admin/Settings.php:239
+#: src/GigManager/Admin/Settings.php:246
 msgid "Shows Page"
 msgstr "Műsor oldal"
 
-#: src/GigManager/Admin/Settings.php:248
+#: src/GigManager/Admin/Settings.php:255
 msgid "— Select a page —"
 msgstr "— Válasszunk egy oldalt —"
 
-#: src/GigManager/Admin/Settings.php:254
+#: src/GigManager/Admin/Settings.php:261
 msgid "The selected page no longer exists. Please choose a new page."
 msgstr "A kiválasztott oldal már nem létezik. Válasszunk új oldalt."
 
-#: src/GigManager/Admin/Settings.php:259
+#: src/GigManager/Admin/Settings.php:266
 msgid ""
 "The Upcoming Shows widget can link to this page. Add a shortcode to this "
 "page to display your full show listing."
@@ -315,23 +316,23 @@ msgstr ""
 "A „Közelgő előadások” modul hivatkozhat erre az oldalra. Helyezzünk el egy "
 "gyorskódot ezen az oldalon, hogy megjelenjen a teljes előadás lista."
 
-#: src/GigManager/Admin/Settings.php:265
+#: src/GigManager/Admin/Settings.php:272
 msgid "Display Country on Venue"
 msgstr "Ország megjelenítése a helyszínnél"
 
-#: src/GigManager/Admin/Settings.php:272 src/GigManager/Admin/Settings.php:294
-#: src/GigManager/Admin/Settings.php:313 src/GigManager/Admin/Settings.php:332
-#: src/GigManager/Admin/Settings.php:354
+#: src/GigManager/Admin/Settings.php:279 src/GigManager/Admin/Settings.php:301
+#: src/GigManager/Admin/Settings.php:320 src/GigManager/Admin/Settings.php:339
+#: src/GigManager/Admin/Settings.php:361 src/GigManager/Admin/Settings.php:383
 msgid "Yes"
 msgstr "Igen"
 
-#: src/GigManager/Admin/Settings.php:278 src/GigManager/Admin/Settings.php:300
-#: src/GigManager/Admin/Settings.php:319 src/GigManager/Admin/Settings.php:338
-#: src/GigManager/Admin/Settings.php:360
+#: src/GigManager/Admin/Settings.php:285 src/GigManager/Admin/Settings.php:307
+#: src/GigManager/Admin/Settings.php:326 src/GigManager/Admin/Settings.php:345
+#: src/GigManager/Admin/Settings.php:367 src/GigManager/Admin/Settings.php:389
 msgid "No"
 msgstr "Nem"
 
-#: src/GigManager/Admin/Settings.php:281
+#: src/GigManager/Admin/Settings.php:288
 msgid ""
 "Useful for international touring acts. Local performers can turn this off to "
 "reduce clutter."
@@ -339,19 +340,19 @@ msgstr ""
 "Hasznos nemzetközi turnék esetén. A helyi előadók kikapcsolhatják ezt a "
 "funkciót, hogy csökkentsék a zavaró elemeket."
 
-#: src/GigManager/Admin/Settings.php:287
+#: src/GigManager/Admin/Settings.php:294
 msgid "Artist Name Links to URL"
 msgstr "Az előadó neve mutasson az URL-re"
 
-#: src/GigManager/Admin/Settings.php:306
+#: src/GigManager/Admin/Settings.php:313
 msgid "Venue Name Links to URL"
 msgstr "Az helyszín neve mutasson az URL-re"
 
-#: src/GigManager/Admin/Settings.php:325
+#: src/GigManager/Admin/Settings.php:332
 msgid "Display Feed Links"
 msgstr "Hírfolyam linkek megjelenítése"
 
-#: src/GigManager/Admin/Settings.php:341
+#: src/GigManager/Admin/Settings.php:348
 msgid ""
 "Display \"RSS | iCal\" links below your show listings so fans can add the "
 "dates to their calendar."
@@ -359,11 +360,23 @@ msgstr ""
 "Megjeleníti az \"RSS | iCal\" hivatkozásokat az előadás lista alatt, hogy a "
 "rajongók hozzá tudják adni az időpontokat a naptárjukhoz."
 
-#: src/GigManager/Admin/Settings.php:347
+#: src/GigManager/Admin/Settings.php:354
+msgid "Display Add to Calendar Links"
+msgstr "Hozzáadás a naptárhoz linkek megjelenítése"
+
+#: src/GigManager/Admin/Settings.php:370
+msgid ""
+"Display an \"Add to calendar\" link on each show in your listings, "
+"downloading a single .ics file for that date."
+msgstr ""
+"Jelenítsen meg egy \"Hozzáadás a naptárhoz\" hivatkozást minden előadásnál, "
+"ami letölti a hozzá tartozó .ics fájlt."
+
+#: src/GigManager/Admin/Settings.php:376
 msgid "Enable Sticky Defaults"
 msgstr "Ragadós alapértelmezett értékek bekapcsolása"
 
-#: src/GigManager/Admin/Settings.php:363
+#: src/GigManager/Admin/Settings.php:392
 msgid ""
 "When enabled, the Artist, Venue, and Tour fields are pre-filled with the "
 "values from your last new show."
@@ -371,90 +384,90 @@ msgstr ""
 "Ha be van kapcsolva, az előadó, a helyszín és a túra mezők előre ki lesznek "
 "töltve a legutóbbi új előadás értékeivel."
 
-#: src/GigManager/Admin/Settings.php:374
+#: src/GigManager/Admin/Settings.php:403
 msgid "Clear your default Artist, Venue, and Tour? This cannot be undone."
 msgstr ""
 "Töröljük az alapértelmezett előadót, helyszínt és turnét? A műveletet nem "
 "lehet visszafordítani."
 
-#: src/GigManager/Admin/Settings.php:376
+#: src/GigManager/Admin/Settings.php:405
 msgid "Click here to clear your defaults."
 msgstr "Kattintsunk ide az alapértelmezett értékek törléséhez."
 
-#: src/GigManager/Admin/Settings.php:385
+#: src/GigManager/Admin/Settings.php:414
 msgid "Onboarding"
 msgstr "Kezdő lépések"
 
-#: src/GigManager/Admin/Settings.php:392
+#: src/GigManager/Admin/Settings.php:421
 msgid "View Welcome Screen"
 msgstr "Üdvözlő képernyő megtekintése"
 
-#: src/GigManager/Admin/Settings.php:411
+#: src/GigManager/Admin/Settings.php:440
 msgid ""
 "These labels are used on the front end only. Admin labels are not affected."
 msgstr ""
 "Ezek a címkék csak a látogatói oldalakon lesznek használva. Az "
 "adminisztrációs felületet nem érinti."
 
-#: src/GigManager/Admin/Settings.php:459
+#: src/GigManager/Admin/Settings.php:488
 msgid "Show (singular)"
 msgstr "Előadás (egyes szám)"
 
-#: src/GigManager/Admin/Settings.php:463
+#: src/GigManager/Admin/Settings.php:492
 msgid "Show (plural)"
 msgstr "Előadás (többes szám)"
 
-#: src/GigManager/Admin/Settings.php:467
+#: src/GigManager/Admin/Settings.php:496
 msgid "Artist (singular)"
 msgstr "Előadó (egyes szám)"
 
-#: src/GigManager/Admin/Settings.php:471
+#: src/GigManager/Admin/Settings.php:500
 msgid "Artist (plural)"
 msgstr "Előadó (többes szám)"
 
-#: src/GigManager/Admin/Settings.php:475
+#: src/GigManager/Admin/Settings.php:504
 msgid "Tour (singular)"
 msgstr "Turné (egyes szám)"
 
-#: src/GigManager/Admin/Settings.php:479
+#: src/GigManager/Admin/Settings.php:508
 msgid "Tour (plural)"
 msgstr "Turné (többes szám)"
 
-#: src/GigManager/Admin/Settings.php:483
+#: src/GigManager/Admin/Settings.php:512
 msgid "Venue (singular)"
 msgstr "Helyszín (egyes szám)"
 
-#: src/GigManager/Admin/Settings.php:487
+#: src/GigManager/Admin/Settings.php:516
 msgid "Venue (plural)"
 msgstr "Helyszín (többes szám)"
 
-#: src/GigManager/Admin/Settings.php:491
+#: src/GigManager/Admin/Settings.php:520
 msgid "Ticket Button Label"
 msgstr "Jegy gomb felirat"
 
-#: src/GigManager/Admin/Settings.php:495
+#: src/GigManager/Admin/Settings.php:524
 msgid "External Link Button Label"
 msgstr "Külső hivatkozás gomb felirat"
 
-#: src/GigManager/Admin/Settings.php:499
+#: src/GigManager/Admin/Settings.php:528
 msgid "\"No Upcoming Shows\" Message"
 msgstr "\"Nincs közelgő előadás\" üzenet"
 
-#: src/GigManager/Admin/Settings.php:502
+#: src/GigManager/Admin/Settings.php:531
 msgid "Displayed when no shows match the current shortcode filter."
 msgstr ""
 "Akkor jelenik meg, amikor nincs a szűrő feltételeinek megfelelő előadás."
 
-#: src/GigManager/Admin/Settings.php:505
+#: src/GigManager/Admin/Settings.php:534
 msgid "\"No Past Shows\" Message"
 msgstr "\"Nincsenek múltbeli előadások\" üzenet"
 
-#: src/GigManager/Admin/Settings.php:521
+#: src/GigManager/Admin/Settings.php:550
 msgid "Support"
 msgstr "Támogatás"
 
 #. translators: 1: opening <a> tag, 2: closing </a> tag and external link icon
-#: src/GigManager/Admin/Settings.php:526
+#: src/GigManager/Admin/Settings.php:555
 #, php-format
 msgid ""
 "I'm happy to support you with bugs and issues through the %1$sofficial "
@@ -468,7 +481,7 @@ msgstr ""
 "is kerülhetnek a bővítménybe."
 
 #. translators: 1: opening <a> tag, 2: closing </a> tag and external link icon, 3: opening <a> tag, 4: closing </a> tag and external link icon
-#: src/GigManager/Admin/Settings.php:536
+#: src/GigManager/Admin/Settings.php:565
 #, php-format
 msgid ""
 "In exchange, you can support me and my work by leaving a %1$sreview%2$s, by "
@@ -477,107 +490,107 @@ msgstr ""
 "Cserébe támogathatsz engem és a munkámat azzal, hogy %1$svéleményt írsz%2$s, "
 "%3$sadományt adsz%4$s, vagy terjeszted a hírt a közösségi médiában."
 
-#: src/GigManager/Admin/Settings.php:545
+#: src/GigManager/Admin/Settings.php:574
 msgid "Shortcode"
 msgstr "Gyorskód"
 
-#: src/GigManager/Admin/Settings.php:547
+#: src/GigManager/Admin/Settings.php:576
 msgid "Use the following shortcode to display shows on any page or post:"
 msgstr ""
 "Használjuk a következő gyorskódot a műsorok megjelenítéséhez bármely oldalon "
 "vagy bejegyzésben:"
 
-#: src/GigManager/Admin/Settings.php:550
+#: src/GigManager/Admin/Settings.php:579
 msgid "Attributes"
 msgstr "Attribútumok"
 
-#: src/GigManager/Admin/Settings.php:555
+#: src/GigManager/Admin/Settings.php:584
 msgid "Attribute"
 msgstr "Attribútum"
 
-#: src/GigManager/Admin/Settings.php:556
+#: src/GigManager/Admin/Settings.php:585
 msgid "Values"
 msgstr "Értékek"
 
-#: src/GigManager/Admin/Settings.php:557
+#: src/GigManager/Admin/Settings.php:586
 msgid "Default"
 msgstr "Alapértelmezett"
 
-#: src/GigManager/Admin/Settings.php:558
+#: src/GigManager/Admin/Settings.php:587
 msgid "Description"
 msgstr "Leírás"
 
-#: src/GigManager/Admin/Settings.php:566
+#: src/GigManager/Admin/Settings.php:595
 msgid "Which shows to display based on date."
 msgstr "Melyik előadásokat mutassa dátum alapján."
 
-#: src/GigManager/Admin/Settings.php:570
+#: src/GigManager/Admin/Settings.php:599
 msgid "Artist slug or ID"
 msgstr "Előadó slug vagy azonosító (ID)"
 
-#: src/GigManager/Admin/Settings.php:571
+#: src/GigManager/Admin/Settings.php:600
 msgid "(all artists)"
 msgstr "(minden előadó)"
 
-#: src/GigManager/Admin/Settings.php:572
+#: src/GigManager/Admin/Settings.php:601
 msgid "Filter shows by a specific artist."
 msgstr "Előadások szűrése egy adott előadó szerint."
 
-#: src/GigManager/Admin/Settings.php:576
+#: src/GigManager/Admin/Settings.php:605
 msgid "Number"
 msgstr "Szám"
 
-#: src/GigManager/Admin/Settings.php:577
+#: src/GigManager/Admin/Settings.php:606
 msgid "(no limit)"
 msgstr "(nincs korlát)"
 
-#: src/GigManager/Admin/Settings.php:578
+#: src/GigManager/Admin/Settings.php:607
 msgid "Maximum number of shows to display."
 msgstr "A megjelenítendő előadások maximális száma."
 
-#: src/GigManager/Admin/Settings.php:583
+#: src/GigManager/Admin/Settings.php:612
 msgid "ASC for upcoming/today/all, DESC for past"
 msgstr ""
 "Nővekvő (ASC) a közelgő/mai/összes előadás, csökkenő (DESC) az elmúlt "
 "előadások esetében."
 
-#: src/GigManager/Admin/Settings.php:584
+#: src/GigManager/Admin/Settings.php:613
 msgid "Sort direction by date."
 msgstr "Dátum szerinti rendezés iránya."
 
-#: src/GigManager/Admin/Settings.php:590
+#: src/GigManager/Admin/Settings.php:619
 msgid "Display template to use."
 msgstr "Használni kívánt sablon."
 
-#: src/GigManager/Admin/Settings.php:595
+#: src/GigManager/Admin/Settings.php:624
 msgid "Examples"
 msgstr "Példák"
 
-#: src/GigManager/Admin/Settings.php:600
+#: src/GigManager/Admin/Settings.php:629
 msgid "All upcoming shows in list format."
 msgstr "Minden közelgő előadás lista formátumban."
 
-#: src/GigManager/Admin/Settings.php:604
+#: src/GigManager/Admin/Settings.php:633
 msgid "Past shows in a table."
 msgstr "Multbéli előadások táblázat formátumban."
 
-#: src/GigManager/Admin/Settings.php:608
+#: src/GigManager/Admin/Settings.php:637
 msgid "Next 5 upcoming shows for a specific artist."
 msgstr "A következő 5 előadás egy adott előadótól."
 
-#: src/GigManager/Admin/Settings.php:612
+#: src/GigManager/Admin/Settings.php:641
 msgid "All shows, newest first, classic layout."
 msgstr "Minden műsor, először a legújabb, klasszikus formátumban."
 
-#: src/GigManager/Admin/Settings.php:619
+#: src/GigManager/Admin/Settings.php:648
 msgid "Templates"
 msgstr "Sablonok"
 
-#: src/GigManager/Admin/Settings.php:621
+#: src/GigManager/Admin/Settings.php:650
 msgid "Three built-in templates are available:"
 msgstr "Három beépített sablon érhető el:"
 
-#: src/GigManager/Admin/Settings.php:626
+#: src/GigManager/Admin/Settings.php:655
 msgid ""
 "Card-style layout with date, details, and action buttons. Best for modern "
 "themes."
@@ -585,19 +598,19 @@ msgstr ""
 "Kártyaszerű elrendezés dátummal, részletekkel és műveleti gombokkal. "
 "Leginkább modern témákhoz ajánlott."
 
-#: src/GigManager/Admin/Settings.php:630
+#: src/GigManager/Admin/Settings.php:659
 msgid ""
 "Traditional data table with one row per show and sortable-style columns."
 msgstr ""
 "Hagyományos táblázat, amelyben minden műsor egy sorban szerepel, és az "
 "oszlopok rendezhetők."
 
-#: src/GigManager/Admin/Settings.php:634
+#: src/GigManager/Admin/Settings.php:663
 msgid "Two-row layout with show details on a second row."
 msgstr "Két soros elrendezés, a részletek a második sorban jelennek meg."
 
 #. translators: 1: plugin templates path, 2: theme override path
-#: src/GigManager/Admin/Settings.php:641
+#: src/GigManager/Admin/Settings.php:670
 #, php-format
 msgid ""
 "To customise templates, copy files from %1$s to %2$s. Your theme copies will "
@@ -607,11 +620,11 @@ msgstr ""
 "másolni. A témához tartozó másolatok elsőbbséget élveznek a bővítmény "
 "alapértelmezett sablonjaihoz képest."
 
-#: src/GigManager/Admin/Settings.php:648
+#: src/GigManager/Admin/Settings.php:677
 msgid "Time Zones"
 msgstr "Időzónák"
 
-#: src/GigManager/Admin/Settings.php:651
+#: src/GigManager/Admin/Settings.php:680
 msgid ""
 "All shows use the site timezone (Settings → General → Timezone). For multi-"
 "timezone touring, add the timezone manually in the show's Notes field (e.g., "
@@ -626,26 +639,26 @@ msgid "Show Date"
 msgstr "Előadás dátuma"
 
 #: src/GigManager/Admin/Show_List.php:53 src/GigManager/Meta/Show_Meta.php:164
-#: templates/table.php:42
+#: templates/table.php:48
 msgid "Time"
 msgstr "Időpont"
 
 #: src/GigManager/Admin/Show_List.php:54 src/GigManager/Meta/Show_Meta.php:179
-#: src/GigManager/Shortcode/Shows.php:263
+#: src/GigManager/Shortcode/Shows.php:266
 msgid "Artist"
 msgstr "Előadó"
 
 #: src/GigManager/Admin/Show_List.php:55 src/GigManager/Meta/Show_Meta.php:214
-#: src/GigManager/Shortcode/Shows.php:264
+#: src/GigManager/Shortcode/Shows.php:267
 msgid "Venue"
 msgstr "Helyszín"
 
 #: src/GigManager/Admin/Show_List.php:56 src/GigManager/Meta/Show_Meta.php:254
-#: src/GigManager/Shortcode/Shows.php:265
+#: src/GigManager/Shortcode/Shows.php:268
 msgid "Tour"
 msgstr "Turné"
 
-#: src/GigManager/Admin/Show_List.php:57 templates/table.php:53
+#: src/GigManager/Admin/Show_List.php:57 templates/table.php:59
 msgid "Status"
 msgstr "Állapot"
 
@@ -653,17 +666,17 @@ msgstr "Állapot"
 msgid "Tickets"
 msgstr "Jegyek"
 
-#: src/GigManager/Admin/Show_List.php:158 src/GigManager/Feed/Ical_Feed.php:142
+#: src/GigManager/Admin/Show_List.php:158 src/GigManager/Feed/Ical_Feed.php:150
 #: src/GigManager/Feed/Rss_Feed.php:80 src/GigManager/Meta/Show_Meta.php:284
-#: src/GigManager/Widget/Upcoming_Shows.php:204 templates/classic.php:132
-#: templates/list.php:68 templates/table.php:94
+#: src/GigManager/Widget/Upcoming_Shows.php:204 templates/classic.php:146
+#: templates/list.php:81 templates/table.php:103
 msgid "Cancelled"
 msgstr "Lemondva"
 
-#: src/GigManager/Admin/Show_List.php:162 src/GigManager/Feed/Ical_Feed.php:144
+#: src/GigManager/Admin/Show_List.php:162 src/GigManager/Feed/Ical_Feed.php:152
 #: src/GigManager/Feed/Rss_Feed.php:82 src/GigManager/Meta/Show_Meta.php:287
-#: src/GigManager/Widget/Upcoming_Shows.php:206 templates/classic.php:134
-#: templates/list.php:70 templates/table.php:96
+#: src/GigManager/Widget/Upcoming_Shows.php:206 templates/classic.php:148
+#: templates/list.php:83 templates/table.php:105
 msgid "Sold Out"
 msgstr "Minden jegy elkelt"
 
@@ -680,8 +693,8 @@ msgid "All Tours"
 msgstr "Összes turné"
 
 #: src/GigManager/Admin/Venue_List.php:42
-#: src/GigManager/Meta/Venue_Meta.php:112 templates/classic.php:42
-#: templates/table.php:46
+#: src/GigManager/Meta/Venue_Meta.php:112 templates/classic.php:48
+#: templates/table.php:52
 msgid "City"
 msgstr "Település"
 
@@ -838,13 +851,13 @@ msgid "No tours found in Trash."
 msgstr "Nincs ilyen turné a lomtárban."
 
 #. translators: %s: site name.
-#: src/GigManager/Feed/Abstract_Feed.php:118
+#: src/GigManager/Feed/Abstract_Feed.php:130
 #, php-format
 msgid "%s — Shows"
 msgstr "%s — Előadások"
 
 #. translators: 1: artist name, 2: venue and/or city.
-#: src/GigManager/Feed/Abstract_Feed.php:144
+#: src/GigManager/Feed/Abstract_Feed.php:156
 #, php-format
 msgid "%1$s at %2$s"
 msgstr "%1$s, %2$s"
@@ -940,8 +953,8 @@ msgstr "Honlap URL"
 msgid "Show Details"
 msgstr "Előadás részletei"
 
-#: src/GigManager/Meta/Show_Meta.php:146 templates/classic.php:40
-#: templates/table.php:40
+#: src/GigManager/Meta/Show_Meta.php:146 templates/classic.php:46
+#: templates/table.php:46
 msgid "Date"
 msgstr "Dátum"
 
@@ -1031,31 +1044,85 @@ msgstr "Tagállam / Tartomány"
 msgid "Postal Code"
 msgstr "Irányítószám"
 
-#: src/GigManager/Meta/Venue_Meta.php:162 templates/classic.php:45
-#: templates/table.php:48
+#: src/GigManager/Meta/Venue_Meta.php:162 templates/classic.php:51
+#: templates/table.php:54
 msgid "Country"
 msgstr "Ország"
 
-#: src/GigManager/Shortcode/Shows.php:159
+#: src/GigManager/Shortcode/Shows.php:162
 msgid "No past shows."
 msgstr "Nincsenek korábbi előadások."
 
-#: src/GigManager/Shortcode/Shows.php:161
+#: src/GigManager/Shortcode/Shows.php:164
 msgid "No upcoming shows."
 msgstr "Nincsenek közelgő előadások."
 
-#: src/GigManager/Shortcode/Shows.php:261
+#: src/GigManager/Shortcode/Shows.php:264
 msgid "Show"
 msgstr "Előadás"
 
-#: src/GigManager/Shortcode/Shows.php:266
+#: src/GigManager/Shortcode/Shows.php:269
 #: src/GigManager/Widget/Upcoming_Shows.php:100
 msgid "Buy Tickets"
 msgstr "Jegyvásárlás"
 
-#: src/GigManager/Shortcode/Shows.php:267
+#: src/GigManager/Shortcode/Shows.php:270
 msgid "More Info"
 msgstr "További információ"
+
+#: src/GigManager/Template/Override_Checker.php:70
+msgid "GigManager template overrides"
+msgstr "GigManager sablon felülírások"
+
+#: src/GigManager/Template/Override_Checker.php:94
+msgid "GigManager template overrides are up to date"
+msgstr "A GigManager sablon felülírások naprakészek"
+
+#: src/GigManager/Template/Override_Checker.php:100
+msgid ""
+"Your theme either does not override GigManager templates, or its overrides "
+"match this version of the plugin."
+msgstr ""
+"Az oldalon használt sablonod vagy nem írja felül a GigManager sablonokat, "
+"vagy a felülírások megegyeznek a bővítmény ezen verziójával."
+
+#. translators: %s: the plugin template's version.
+#: src/GigManager/Template/Override_Checker.php:113
+#, php-format
+msgid "Your copy has no version header. The plugin's template is version %s."
+msgstr ""
+"A felülírásaidban nincs verzió megjelölve a fejlécben. A bővítmény "
+"sablonverziója: %s"
+
+#. translators: 1: version of the copy in the theme, 2: the plugin template's version.
+#: src/GigManager/Template/Override_Checker.php:116
+#, php-format
+msgid "Your copy is version %1$s. The plugin's template is version %2$s."
+msgstr "A felülírásod verziója %1$s. A bővítmény sablonverziója: %2$s."
+
+#: src/GigManager/Template/Override_Checker.php:123
+msgid "Some GigManager template overrides may be out of date"
+msgstr "Néhány GigManager sablon felülírás elavult lehet"
+
+#: src/GigManager/Template/Override_Checker.php:124
+msgid ""
+"These templates in your theme override GigManager templates that have "
+"changed since the override was made. They may be missing newer features or "
+"fixes."
+msgstr ""
+"Ezek a sablonok felülírják azokat a GigManager sablonokat, amelyek a "
+"felülírás elkészülte óta megváltoztak. Hiányozhatnak belőlük újabb funkciók "
+"vagy javítások."
+
+#: src/GigManager/Template/Override_Checker.php:125
+msgid ""
+"Compare each file with the same file in the plugin's templates folder and "
+"copy over the changes. Then set the @version line in your copy to the plugin "
+"template's version."
+msgstr ""
+"Hasonlítsd össze az egyes fájlokat ugyanazzal a fájllal a bővítmény "
+"templates mappájában, és másold át a módosításokat. Ezután állítsd be a "
+"@version sort a bővítmény sablon verziójára."
 
 #: src/GigManager/Widget/Upcoming_Shows.php:28
 msgid "GigManager — Upcoming Shows"
@@ -1094,34 +1161,38 @@ msgstr ""
 "Ez a kifejezés a GigManager beállításaiban megadott oldalra mutat. (Hagyjuk "
 "üresen a link kikapcsolásához.)"
 
-#: templates/classic.php:107
+#: templates/calendar-link.php:31
+msgid "Add to calendar"
+msgstr "Hozzáadás a naptárhoz"
+
+#: templates/classic.php:116
 msgid "Time:"
 msgstr "Időpont:"
 
-#: templates/classic.php:111
+#: templates/classic.php:121
 msgid "Admission:"
 msgstr "Belépődíj:"
 
-#: templates/classic.php:115
+#: templates/classic.php:126
 msgid "Box office:"
 msgstr "Jegyiroda:"
 
-#: templates/classic.php:119
+#: templates/classic.php:131
 msgid "Address:"
 msgstr "Cím:"
 
-#: templates/classic.php:123
+#: templates/classic.php:136
 msgid "Venue phone:"
 msgstr "Helyszín telefonszáma:"
 
-#: templates/feed-links.php:31
+#: templates/feed-links.php:34
 msgid "RSS"
 msgstr "RSS"
 
-#: templates/feed-links.php:41
+#: templates/feed-links.php:45
 msgid "iCal"
 msgstr "iCal"
 
-#: templates/table.php:54
+#: templates/table.php:60
 msgid "Actions"
 msgstr "Műveletek"

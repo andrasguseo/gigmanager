@@ -56,14 +56,7 @@ class Loader {
 		$template_name = sanitize_file_name( $template_name );
 		$file_name     = $template_name . '.php';
 
-		/**
-		 * Filter the theme subdirectory path for template overrides.
-		 *
-		 * @since 1.0.0
-		 *
-		 * @param string $path The theme subdirectory name.
-		 */
-		$theme_path = apply_filters( 'gigmanager_template_path', 'gigmanager' );
+		$theme_path = self::theme_path();
 
 		// Check theme/child-theme first.
 		$template = locate_template( trailingslashit( $theme_path ) . $file_name );
@@ -81,5 +74,23 @@ class Loader {
 		}
 
 		return $template;
+	}
+
+	/**
+	 * Get the theme subdirectory that holds template overrides.
+	 *
+	 * @since 1.1.1
+	 *
+	 * @return string
+	 */
+	public static function theme_path(): string {
+		/**
+		 * Filter the theme subdirectory path for template overrides.
+		 *
+		 * @since 1.0.0
+		 *
+		 * @param string $path The theme subdirectory name.
+		 */
+		return (string) apply_filters( 'gigmanager_template_path', 'gigmanager' );
 	}
 }

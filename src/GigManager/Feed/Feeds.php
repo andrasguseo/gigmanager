@@ -37,13 +37,22 @@ class Feeds {
 	const ICAL_FEED = 'gigmanager-ical';
 
 	/**
-	 * Option key storing the plugin version last seen on the front end.
+	 * Option flag that asks CPT_Registry to flush the rewrite rules.
 	 *
-	 * @since 1.1.0
+	 * @since 1.1.1
 	 *
 	 * @var string
 	 */
-	const VERSION_OPTION = 'gigmanager_version';
+	const FLUSH_OPTION = 'gigmanager_flush_rewrites';
+
+	/**
+	 * Transient that limits how often a missing-rules flush is re-requested.
+	 *
+	 * @since 1.1.1
+	 *
+	 * @var string
+	 */
+	const RETRY_TRANSIENT = 'gigmanager_feed_flush_retry';
 
 	/**
 	 * Hook into WordPress.
@@ -119,26 +128,78 @@ class Feeds {
 	}
 
 	/**
-	 * Flag a rewrite-rule flush when the plugin version changes.
+	 * Build the URL of the single-show .ics download.
 	 *
-	 * The feed rewrite rules are added on `init`; when upgrading an existing
-	 * install (where the activation hook does not run) the stored version will
-	 * differ, so we reuse CPT_Registry's one-time flush mechanism to register
-	 * the pretty feed permalinks.
+	 * @since 1.1.1
+	 *
+	 * @param int $show_id The show post ID.
+	 *
+	 * @return string
+	 */
+	public static function get_show_ical_url( int $show_id ): string {
+		return self::get_feed_url( self::ICAL_FEED, [ 'show' => $show_id ] );
+	}
+
+	/**
+	 * Flag a rewrite-rule flush when the feed rewrite rules are missing.
+	 *
+	 * The feed rules are added on `init`, but WordPress only stores them when
+	 * the rewrite rules are flushed. Instead of trusting a one-time flush that
+	 * may have been missed (a lost flag, an object cache, no admin page load),
+	 * this checks the stored rules for the real condition and re-flags the
+	 * flush until the rules are present. The flush itself is done by
+	 * CPT_Registry::maybe_flush_rewrite_rules() on `admin_init`.
 	 *
 	 * @since 1.1.0
+	 * @since 1.1.1 Checks the stored rewrite rules instead of the plugin version.
 	 *
 	 * @return void
 	 */
 	protected function maybe_schedule_flush(): void {
-		$current = defined( 'GIGMANAGER_VERSION' ) ? GIGMANAGER_VERSION : '';
-		$stored  = get_option( self::VERSION_OPTION, '' );
-
-		if ( $stored === $current ) {
+		// Plain permalinks use ?feed=... and need no rewrite rules.
+		if ( '' === (string) get_option( 'permalink_structure' ) ) {
 			return;
 		}
 
-		update_option( self::VERSION_OPTION, $current );
-		update_option( 'gigmanager_flush_rewrites', true );
+		// A flush is already pending.
+		if ( get_option( self::FLUSH_OPTION ) ) {
+			return;
+		}
+
+		$rules = get_option( 'rewrite_rules' );
+
+		// Empty means WordPress will generate the rules (including ours) on demand.
+		if ( ! is_array( $rules ) || $this->has_feed_rules( $rules ) ) {
+			return;
+		}
+
+		// Something else may strip the feed rules after every flush (a plugin
+		// that disables feeds, say). Retry at most once an hour so that cannot
+		// turn into a flush on every admin request.
+		if ( get_transient( self::RETRY_TRANSIENT ) ) {
+			return;
+		}
+
+		set_transient( self::RETRY_TRANSIENT, 1, HOUR_IN_SECONDS );
+		update_option( self::FLUSH_OPTION, true );
+	}
+
+	/**
+	 * Whether the stored rewrite rules include the GigManager feeds.
+	 *
+	 * @since 1.1.1
+	 *
+	 * @param array<string, string> $rules The stored rewrite rules.
+	 *
+	 * @return bool
+	 */
+	protected function has_feed_rules( array $rules ): bool {
+		foreach ( array_keys( $rules ) as $regex ) {
+			if ( str_contains( (string) $regex, self::ICAL_FEED ) ) {
+				return true;
+			}
+		}
+
+		return false;
 	}
 }

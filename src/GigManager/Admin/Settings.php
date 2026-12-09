@@ -79,6 +79,7 @@ class Settings {
 	 * does not erase the other tab's values.
 	 *
 	 * @since 1.0.0
+	 * @since 1.1.1 Sanitizes show_calendar_links.
 	 *
 	 * @param array $input The submitted values.
 	 *
@@ -110,6 +111,10 @@ class Settings {
 
 		if ( isset( $input['show_feed_links'] ) ) {
 			$options['show_feed_links'] = 'yes' === $input['show_feed_links'] ? 'yes' : 'no';
+		}
+
+		if ( isset( $input['show_calendar_links'] ) ) {
+			$options['show_calendar_links'] = 'yes' === $input['show_calendar_links'] ? 'yes' : 'no';
 		}
 
 		if ( isset( $input['sticky_defaults'] ) ) {
@@ -218,6 +223,7 @@ class Settings {
 	 * Render the General tab.
 	 *
 	 * @since 1.0.0
+	 * @since 1.1.1 Added the "Display Add to Calendar Links" setting.
 	 *
 	 * @return void
 	 */
@@ -227,6 +233,7 @@ class Settings {
 		$artist_link     = Options::get( 'artist_link' );
 		$venue_link      = Options::get( 'venue_link' );
 		$show_feed_links = Options::get( 'show_feed_links' );
+		$show_cal_links  = Options::get( 'show_calendar_links' );
 		$sticky_defaults = Options::get( 'sticky_defaults' );
 
 		$name_prefix = Options::OPTION_KEY;
@@ -339,6 +346,28 @@ class Settings {
 					</label>
 					<p class="description">
 						<?php esc_html_e( 'Display "RSS | iCal" links below your show listings so fans can add the dates to their calendar.', 'gigmanager' ); ?>
+					</p>
+				</td>
+			</tr>
+			<tr>
+				<th scope="row">
+					<?php esc_html_e( 'Display Add to Calendar Links', 'gigmanager' ); ?>
+				</th>
+				<td>
+					<label>
+						<input type="radio"
+						       name="<?php echo esc_attr( $name_prefix . '[show_calendar_links]' ); ?>"
+						       value="yes" <?php checked( $show_cal_links, 'yes' ); ?> />
+						<?php esc_html_e( 'Yes', 'gigmanager' ); ?>
+					</label>
+					<label style="margin-left: 16px;">
+						<input type="radio"
+						       name="<?php echo esc_attr( $name_prefix . '[show_calendar_links]' ); ?>"
+						       value="no" <?php checked( $show_cal_links, 'no' ); ?> />
+						<?php esc_html_e( 'No', 'gigmanager' ); ?>
+					</label>
+					<p class="description">
+						<?php esc_html_e( 'Display an "Add to calendar" link on each show in your listings, downloading a single .ics file for that date.', 'gigmanager' ); ?>
 					</p>
 				</td>
 			</tr>

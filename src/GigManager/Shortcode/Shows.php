@@ -4,6 +4,7 @@ namespace AGU\GigManager\Shortcode;
 
 use AGU\GigManager\Feed\Feeds;
 use AGU\GigManager\Options;
+use AGU\GigManager\Plugin;
 use AGU\GigManager\Query\Show_Query;
 use AGU\GigManager\Template\Loader;
 
@@ -49,7 +50,7 @@ class Shows {
 	public function register_styles(): void {
 		wp_register_style(
 			'gigmanager',
-			\AGU\GigManager\Plugin::get()->plugin_url . 'src/resources/css/gigmanager.css',
+			Plugin::get()->plugin_url . 'src/resources/css/gigmanager.css',
 			[],
 			'1.0.0'
 		);
@@ -59,6 +60,7 @@ class Shows {
 	 * Render the shortcode.
 	 *
 	 * @since 1.0.0
+	 * @since 1.1.1 Passes calendar_links to the templates.
 	 *
 	 * @param array|string $atts    Shortcode attributes.
 	 * @param string|null  $content Shortcode content (unused).
@@ -98,10 +100,11 @@ class Shows {
 
 		ob_start();
 		Loader::load( $template, [
-			'shows'      => $shows,
-			'scope'      => $scope,
-			'labels'     => $labels,
-			'feed_links' => $this->get_feed_links( $scope, $atts['artist'] ),
+			'shows'          => $shows,
+			'scope'          => $scope,
+			'labels'         => $labels,
+			'feed_links'     => $this->get_feed_links( $scope, $atts['artist'] ),
+			'calendar_links' => 'yes' === Options::get( 'show_calendar_links' ),
 		] );
 
 		return ob_get_clean();

@@ -87,6 +87,7 @@ class Options {
 	 * Get the default values for all plugin options.
 	 *
 	 * @since 1.0.0
+	 * @since 1.1.1 Added the show_calendar_links default.
 	 *
 	 * @return array
 	 */
@@ -98,6 +99,7 @@ class Options {
 			'artist_link'            => 'yes',
 			'venue_link'             => 'yes',
 			'show_feed_links'        => 'yes',
+			'show_calendar_links'    => 'yes',
 			'sticky_defaults'        => 'yes',
 
 			// Labels.
