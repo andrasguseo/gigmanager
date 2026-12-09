@@ -24,6 +24,7 @@ The plugin uses native WordPress custom post types for Shows, Artists, Venues, a
 * **Shortcode** — Display upcoming, past, or all shows anywhere on your site with the `[gigmanager_shows]` shortcode.
 * **Three display templates** — Choose from list (card-style), table, or classic (two-row) layouts.
 * **Sidebar widget** — Show a compact list of upcoming shows in any widget area.
+* **Add to calendar links** — Each show in your listings gets an "Add to calendar" link that downloads a single .ics file, so a fan can save one date without subscribing to the whole feed.
 * **RSS and iCal feeds** — Publish your shows as an RSS feed or a subscribable calendar (.ics) that fans can add to Google Calendar, Apple Calendar, or Outlook.
 * **Customize to your liking** — You can override any of the templates. Paste them into your theme's `gigmanager/` directory to customize the output.
 * **Customizable labels** — Rename "Show", "Artist", "Tour", and more from the settings page with ease.
@@ -89,6 +90,34 @@ Both accept the same filters as the shortcode via query parameters — `scope`, 
 
 "RSS | iCal" links appear below your show listings by default, and inherit whatever filters the listing uses. You can turn them off with the "Display Feed Links" setting on the General tab. To restyle them, copy `templates/feed-links.php` into your theme's `gigmanager/` directory — all three display templates pull in that one file.
 
+= Can I style the ticket and More Info links in the classic template as buttons? =
+
+Yes. The classic template keeps them as plain links by default, but they carry the same `gigmanager-btn` classes as the list and table templates. To get the button look, add this under **Appearance → Customize → Additional CSS**:
+
+```
+.gigmanager-classic .gigmanager-btn,
+.gigmanager-classic .gigmanager-btn:hover {
+	display: inline-block;
+	padding: 0.35em 0.85em;
+	border: 1px solid currentColor;
+	border-radius: 3px;
+	font-size: 0.85em;
+	font-weight: 600;
+	text-decoration: none;
+	white-space: nowrap;
+}
+.gigmanager-classic .gigmanager-btn--ticket,
+.gigmanager-classic .gigmanager-btn--ticket:hover {
+	background: #1d2327;
+	border-color: #1d2327;
+	color: #fff;
+}
+```
+
+= Can fans add a single show to their calendar? =
+
+Yes. Each show in your listings has an "Add to calendar" link that downloads an .ics file for that one date. You can turn the links off with the "Display Add to Calendar Links" setting on the General tab. The file comes from `https://your-site.com/feed/gigmanager-ical/?show=123`, where `123` is the show's post ID. To restyle the link, copy `templates/calendar-link.php` into your theme's `gigmanager/` directory — all three display templates pull in that one file.
+
 = My feed links go to a 404 page. How do I fix it? =
 
 Go to **Settings → Permalinks** and click **Save Changes** without changing anything. That rebuilds WordPress's rewrite rules so the feed URLs resolve. You only need to do it once, after installing or updating the plugin.
@@ -105,6 +134,12 @@ Go to **Settings → Permalinks** and click **Save Changes** without changing an
 
 == Changelog ==
 
+= [1.1.1] Unreleased =
+* Feature - Add an "Add to calendar" link to each show in the list, table and classic templates, downloading a single-show .ics file.
+* Feature - Add a "Display Add to Calendar Links" setting on the General tab to turn those links on or off.
+* Tweak - The classic template's ticket and "More Info" links now carry the same `gigmanager-btn` classes as the list and table templates, so they can be styled as buttons. They still look like plain links by default.
+* Tweak - Add a space after the "More Info" button in the classic template so it no longer runs into the text that follows.
+
 = [1.1.0] 2026-09-17 =
 * Feature - Add an RSS feed of shows at `/feed/gigmanager-rss/`.
 * Feature - Add a subscribable iCal (.ics) feed of shows at `/feed/gigmanager-ical/`.
@@ -116,6 +151,9 @@ Go to **Settings → Permalinks** and click **Save Changes** without changing an
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Adds an "Add to calendar" link to every show.
 
 = 1.1.0 =
 Adds RSS and iCal feeds for your shows. After updating, go to Settings → Permalinks and click Save Changes once, or the feed URLs will return a 404.
