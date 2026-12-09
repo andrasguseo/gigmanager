@@ -5,6 +5,7 @@
  * This template can be overridden by copying it to
  * {your-theme}/gigmanager/table.php
  *
+ * @version 1.1.1
  *
  * @since   1.1.1 Added the "Add to calendar" link, the gigmanager-table__row class on rows and gigmanager-table__* classes on cells.
  * @since   1.0.0

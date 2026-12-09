@@ -5,6 +5,7 @@
  * This template can be overridden by copying it to
  * {your-theme}/gigmanager/classic.php
  *
+ * @version 1.1.1
  *
  * @since   1.1.1 Added the "Add to calendar" link. Ticket and More Info links now carry the gigmanager-btn classes.
  * @since   1.0.0

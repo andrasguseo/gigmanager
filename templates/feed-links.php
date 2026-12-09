@@ -9,6 +9,7 @@
  * {your-theme}/gigmanager/feed-links.php
  *
  * @since 1.1.0
+ * @version 1.1.0
  *
  * @var array $feed_links Feed URLs keyed by format ('rss', 'ical'). Empty when
  *                        the "Display Feed Links" setting is disabled.

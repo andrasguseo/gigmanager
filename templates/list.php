@@ -5,6 +5,7 @@
  * This template can be overridden by copying it to
  * {your-theme}/gigmanager/list.php
  *
+ * @version 1.1.1
  *
  * @since   1.1.1 Added the "Add to calendar" link to the show actions.
  * @since   1.0.0

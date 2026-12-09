@@ -8,6 +8,7 @@
  * This template can be overridden by copying it to
  * {your-theme}/gigmanager/calendar-link.php
  *
+ * @version 1.1.1
  *
  * @since   1.1.1
  *
